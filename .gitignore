@@ -1,0 +1,23 @@
+# Compiled class files
+*.class
+bin/
+test-bin/
+
+# Data files
+*.ser
+payment_transactions.log
+
+# JUnit library
+lib/
+
+# Build artifacts
+sources.txt
+test_sources.txt
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
